@@ -1,6 +1,6 @@
 /* ===== Config ===== */
-const DEALER_WHATSAPP = "919999999999"; // TODO: replace with real WhatsApp Business number
-const DEALER_PHONE = "+91 99999 99999";
+const DEALER_WHATSAPP = "918120999966"; // TODO: replace with real WhatsApp Business number
+const DEALER_PHONE = "+91 81209 99966";
 
 /* ===== Shrink header logo on scroll (every page shares this header) ===== */
 function initHeaderScroll(){
